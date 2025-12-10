@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Data & outputs
+data/
+best_mnist_cnn.pth
+*.pth
+*.pt
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
