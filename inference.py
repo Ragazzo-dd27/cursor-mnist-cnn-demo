@@ -14,7 +14,7 @@ def setup_font():
     设置 Matplotlib 字体，避免中文乱码；Windows 通常有 SimHei。
     若本机缺少中文字体，可改为英文字段。
     """
-    matplotlib.rcParams["font.family"] = ["SimHei", "Arial Unicode MS", "DejaVu Sans"]
+    matplotlib.rcParams["font.family"] = ["SimHei", "Microsoft YaHei", "DejaVu Sans"]
     matplotlib.rcParams["axes.unicode_minus"] = False
 
 
